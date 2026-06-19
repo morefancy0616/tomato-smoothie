@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>-5kg 토마토 위고비 스무디 레시피 🍅</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap');
+  @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #FDFAF8;
+    --warm-white: #FFF6F4;
+    --main: #C0392B;
+    --main-deep: #922B21;
+    --main-light: #FDECEA;
+    --accent: #E74C3C;
+    --text: #1A1A1A;
+    --text-mid: #555;
+    --text-light: #888;
+    --border: #F0E0DE;
+  }
+
+  body {
+    background: var(--cream);
+    font-family: 'Pretendard', -apple-system, sans-serif;
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* 쿠팡 */
+  .coupang-bar {
+    background: var(--cream);
+    text-align: center;
+    padding: 7px 16px;
+    font-size: 11px;
+    color: var(--text-light);
+    line-height: 1.5;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #C0392B, #E74C3C);
+    padding: 20px 24px 36px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    bottom: -30px; left: 50%;
+    transform: translateX(-50%);
+    width: 120%; height: 60px;
+    background: var(--cream);
+    border-radius: 50% 50% 0 0;
+  }
+  .hero h1 {
+    font-size: 26px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.35;
+    letter-spacing: -0.5px;
+  }
+  .hero-sub {
+    margin-top: 10px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.9);
+    font-weight: 500;
+  }
+
+  /* BADGE */
+  .badge-row {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 8px 24px 0;
+  }
+  .badge {
+    background: var(--main-light);
+    color: var(--main);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+
+  /* SECTION */
+  .section {
+    padding: 20px 24px 0;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .section-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-light);
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+  }
+  .steps .section-title {
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    color: var(--text);
+  }
+
+  /* INGREDIENTS */
+  .ingredient-group {
+    background: var(--warm-white);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+  }
+  .ingredient-group-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-light);
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+  .ingredient-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 15px;
+  }
+  .ingredient-row:last-child { border-bottom: none; }
+  .ingredient-name { font-weight: 500; }
+  .ingredient-amount {
+    font-weight: 700;
+    color: var(--main);
+    font-size: 14px;
+  }
+
+  /* KEY INGREDIENT */
+  .secret-box {
+    background: linear-gradient(135deg, #FDECEA, #FAD7D3);
+    border: 2px dashed var(--main);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  .key-name {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Gaegu', sans-serif;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .key-amount {
+    font-size: 14px;
+    color: var(--text-mid);
+    font-weight: 500;
+    margin-bottom: 14px;
+  }
+  .key-btn {
+    display: inline-block;
+    background: var(--main);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-family: 'Pretendard', sans-serif;
+    transition: background 0.2s;
+  }
+  .key-btn:hover { background: var(--main-deep); }
+
+  /* STEPS */
+  .steps { padding: 20px 24px 0; max-width: 480px; margin: 0 auto; }
+  .step {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    align-items: flex-start;
+  }
+  .step-num {
+    flex-shrink: 0;
+    width: 22px; height: 22px;
+    background: var(--main);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 900;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3px;
+  }
+  .step-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text);
+    font-weight: 400;
+  }
+  .step-text strong { font-weight: 700; }
+  .step-tip {
+    display: inline-block;
+    background: var(--main-light);
+    color: var(--main);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-top: 6px;
+  }
+
+  /* POINTS BOX */
+  .points-box {
+    margin: 20px 24px 0;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+    background: var(--main-light);
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid #F0C8C4;
+  }
+  .points-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--main);
+    margin-bottom: 14px;
+  }
+  .point-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+  .point-item:last-child { margin-bottom: 0; }
+
+  /* SHARE */
+  .share-section {
+    margin: 20px 24px 32px;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+    background: var(--main);
+    border-radius: 16px;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .share-title {
+    font-size: 15px;
+    color: #fff;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .share-copy-btn {
+    background: #fff;
+    color: var(--main-deep);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Pretendard', sans-serif;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+  }
+  .share-copy-btn:hover { opacity: 0.85; }
+
+  /* TOAST */
+  .toast {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--text);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 999px;
+    opacity: 0;
+    transition: all 0.3s;
+    pointer-events: none;
+    white-space: nowrap;
+    z-index: 200;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- 쿠팡 파트너스 -->
+<div class="coupang-bar">
+  쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>🍅 -5kg 토마토 위고비 스무디</h1>
+  <p class="hero-sub">라이코펜 흡수율 UP · 체지방 감소 도움</p>
+</div>
+
+<!-- BADGES -->
+<div class="badge-row">
+  <span class="badge">🍅 라이코펜</span>
+  <span class="badge">💧 독소 배출</span>
+  <span class="badge">⚡ 간편 완성</span>
+</div>
+
+<!-- INGREDIENTS -->
+<div class="section">
+  <p class="section-title">🛒 재료 (1인분)</p>
+
+  <div class="ingredient-group">
+    <p class="ingredient-group-title">기본 재료</p>
+    <div class="ingredient-row">
+      <span class="ingredient-name">🍅 토마토</span>
+      <span class="ingredient-amount">2알</span>
+    </div>
+    <div class="ingredient-row">
+      <span class="ingredient-name">💧 물 또는 코코넛워터</span>
+      <span class="ingredient-amount">50~100ml</span>
+    </div>
+  </div>
+
+  <!-- KEY INGREDIENT -->
+  <div class="secret-box">
+    <p class="key-name">✨ 핵심재료 <span style="font-size:16px;font-family:'Gaegu',sans-serif;color:var(--text-mid);">1스푼</span></p>
+    <p class="key-amount">라이코펜 흡수율 · 독소배출 · 체지방 감소의 핵심</p>
+    <a class="key-btn" href="https://link.coupang.com/a/eHY5SaYl4u" target="_blank" rel="noopener">핵심재료 확인하기 →</a>
+  </div>
+</div>
+
+<!-- STEPS -->
+<div class="steps">
+  <p class="section-title">👨🏻‍🍳 만드는 방법</p>
+
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-text">
+      끓는 물에 토마토를 <strong>30초간 살짝 데쳐주기</strong>
+      <span class="step-tip">💡 1~2번 생략 가능해요</span>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-text">
+      토마토 <strong>껍질을 벗겨내고</strong> 먹기 좋게 자르기
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-text">
+      자른 토마토 + 물 + <strong><a href="https://link.coupang.com/a/eHY5SaYl4u" target="_blank" rel="noopener" style="color:var(--main);text-decoration:underline;">✨핵심재료</a></strong> 넣기
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-text">
+      블렌더에 돌려 <strong>갈아주면 완성!</strong> 🍅
+    </div>
+  </div>
+</div>
+
+<!-- POINTS -->
+<div class="points-box">
+  <p class="points-title">✅ 핵심재료 포인트</p>
+  <div class="point-item">
+    <span>🍅</span>
+    <span><strong>라이코펜 흡수율</strong>을 높여줘요</span>
+  </div>
+  <div class="point-item">
+    <span>💧</span>
+    <span>몸속 <strong>독소를 배출</strong>해주는데 도움을 줘요</span>
+  </div>
+  <div class="point-item">
+    <span>🔥</span>
+    <span><strong>체지방 감소</strong>에 도움을 줘요</span>
+  </div>
+</div>
+
+<!-- SHARE -->
+<div class="share-section" style="margin-top:20px;">
+  <p class="share-title">🔗 이 레시피 공유하기</p>
+  <button class="share-copy-btn" onclick="copyLink()">링크복사</button>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2200);
+  }
+  function copyLink() {
+    navigator.clipboard.writeText(window.location.href).then(() => {
+      showToast('🔗 링크 복사 완료!');
+    });
+  }
+</script>
+
+</body>
+</html>
